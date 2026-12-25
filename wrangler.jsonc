@@ -1,0 +1,7 @@
+{
+  "name": "godot-remote-updates",
+  "compatibility_date": "2026-12-25",
+  "assets": {
+    "directory": "./public"
+  }
+}
